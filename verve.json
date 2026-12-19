@@ -1,4 +1,0 @@
-{
-  "regions": ["icn1"],
-  "functions": { "api/dart.js": { "maxDuration": 30 } }
-}
